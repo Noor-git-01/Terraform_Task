@@ -6,7 +6,7 @@ FROM python:3.12-slim
 
 WORKDIR /app
 
-# 3. Copy requriements file
+# 3. Copy requirements file
 
 COPY requirements.txt .
 
