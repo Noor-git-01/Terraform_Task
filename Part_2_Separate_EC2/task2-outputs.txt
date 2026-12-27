@@ -1,0 +1,7 @@
+backend_instance_id = "i-035ea373c2b2992dd"
+backend_internal_url = "http://172.31.14.253:5000"
+backend_private_ip = "172.31.14.253"
+backend_public_ip = "15.252.183.87"
+frontend_instance_id = "i-03018d81fbae13d2b"
+frontend_public_ip = "65.0.5.154"
+frontend_url = "http://65.0.5.154:3000"

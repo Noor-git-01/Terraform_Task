@@ -1,0 +1,5 @@
+data.aws_ami.ubuntu
+aws_instance.backend
+aws_instance.frontend
+aws_security_group.backend_sg
+aws_security_group.frontend_sg
